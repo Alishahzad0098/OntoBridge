@@ -1,0 +1,20 @@
+[
+  {
+    "id": "E01",
+    "student_id": "S001",
+    "course_id": "CS101",
+    "term": "Spring"
+  },
+  {
+    "id": "E02",
+    "student_id": "S002",
+    "course_id": "DS201",
+    "term": "Spring"
+  },
+  {
+    "id": "E03",
+    "student_id": "S003",
+    "course_id": "CS101",
+    "term": "Autumn"
+  }
+]

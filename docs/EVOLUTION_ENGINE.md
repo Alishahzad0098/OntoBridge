@@ -1,0 +1,14 @@
+# Evolution lifecycle
+
+Open **Evolution Center** for a workspace ontology. Its failure analysis reads retained tasks and optional feedback for the active parent. Observed MCP calls and externally reported outcomes have separate labels. Grouped issues, source schema drift, newly uploaded documents and configured frequency thresholds recommend investigation. The workspace owner can start a session manually. Recommendations are computed on request.
+
+1. Freeze the active parent, diagnosis task IDs, independent approved cases, evaluation mode, service limits, acceptance criteria and round budget. The protected cases never enter the patch generator or proposal-provider prompt.
+2. Generate one candidate. Deterministic repair reconstructs source-supported filter rules from the parent’s captured inputs and targets a discrepancy on a diagnosed mapping. The experiment changes the affected record only. Other hypotheses can use typed additions, modifications, aliases, evidence attachment or deprecation with explicit source IDs. External, schema and tool findings can remain engineering recommendations without any patch.
+3. An optional OpenAI-compatible or Ollama provider can propose a targeted alias from up to four selected evidence excerpts. Authorize the provider, passage sharing and maximum batch count when creating the session. A reserved batch allows at most two attempts with up to 1,500 output tokens each. Spent reservations persist even on failure. The operator controls model pricing. The default offline workflow has no model calls.
+4. Validate the experiment, then evaluate the parent and candidate with the shared agent. Each case saves its actual measurements. A restarted API can resume from the next unfinished case. Optimistic revisions protect concurrent actions. The configured deadline also applies while awaiting review.
+5. Approve and publish only after the gate passes. Rejecting leaves room for another hypothesis within budget. Exhaustion or expiry closes the session as incomplete. Cancellation preserves the parent. Publication commits the next immutable edition, active pointer, outcome and trajectory checkpoint together. The experimental candidate stays separate. An optional Neo4j mirror is refreshed after commit.
+6. Use **Version history** for rollback. New MCP calls immediately resolve the active pointer again.
+
+A session stores its parent, round history, targeted before/after records, evidence, measured scores, owner decision and candidate lineage. Case questions and expected answers are discarded at terminal transitions. Checkpoints and aggregate measurements remain for audit. The API expires stale live sessions on startup and hourly. Administrative deletion of a workspace cascades to sessions. The console does not autonomously rewrite application code or publish model proposals.
+
+[Evaluation methodology](EVALUATION_METHODOLOGY.md) · [Reproducible demonstration](DEMONSTRATION.md)

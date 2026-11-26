@@ -1,0 +1,26 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      ONTO_SQLITE_ROOT: /app/sample_data
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    volumes:
+      - onto_state:/app/.ontobridge
+    ports:
+      - "127.0.0.1:8000:8000"
+  web:
+    build: frontend
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:5173:80"
+volumes:
+  onto_state:
+

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "OR1",
+    "customer_id": "CU1",
+    "product_id": "PR2",
+    "quantity": 2
+  },
+  {
+    "id": "OR2",
+    "customer_id": "CU2",
+    "product_id": "PR1",
+    "quantity": 3
+  }
+]

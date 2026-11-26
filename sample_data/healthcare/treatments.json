@@ -1,0 +1,16 @@
+[
+  {
+    "id": "TR1",
+    "patient_id": "P01",
+    "doctor_id": "D02",
+    "disease_id": "C01",
+    "label": "Review A"
+  },
+  {
+    "id": "TR2",
+    "patient_id": "P02",
+    "doctor_id": "D01",
+    "disease_id": "C02",
+    "label": "Review B"
+  }
+]

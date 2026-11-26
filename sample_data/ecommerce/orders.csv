@@ -1,0 +1,3 @@
+id,customer_id,product_id,quantity
+OR1,CU1,PR2,2
+OR2,CU2,PR1,3
